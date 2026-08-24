@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>BiznesJoy AI — Boshlash</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo"> BiznesJoy <span>AI</span> </a>
+
+        <div class="nav-links">
+          <a href="index.html"> Bosh sahifa </a>
+
+          <a href="about.html"> Loyiha haqida </a>
+
+          <a href="how.html"> Qanday ishlaydi? </a>
+
+          <a href="analysis.html"> Tahlil </a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="page-header">
+      <span class="badge"> BIZNES TAHLILI </span>
+
+      <h1>
+        Biznesingizni
+        <span>sinab ko‘ring.</span>
+      </h1>
+
+      <p>
+        Biznes ma’lumotlaringizni kiriting va demo tahlilni ishga tushiring.
+      </p>
+    </section>
+
+    <section class="form-section">
+      <form class="business-form">
+        <label> Ismingiz </label>
+
+        <input type="text" placeholder="Ismingizni kiriting" />
+
+        <label> Biznes turi </label>
+
+        <select>
+          <option>Kafe</option>
+
+          <option>Mini-market</option>
+
+          <option>Ta’lim markazi</option>
+
+          <option>Go‘zallik saloni</option>
+
+          <option>Boshqa</option>
+        </select>
+
+        <label> Boshlang‘ich budjet </label>
+
+        <input type="number" placeholder="100000000" />
+
+        <label> Shahar / hudud </label>
+
+        <input type="text" placeholder="Masalan: Buxoro" />
+
+        <label> Qo‘shimcha ma’lumot </label>
+
+        <textarea
+          rows="5"
+          placeholder="Biznesingiz haqida qisqacha..."
+        ></textarea>
+
+        <button type="button" class="btn green" onclick="showMessage()">
+          AI tahlilini boshlash →
+        </button>
+
+        <div id="message"></div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="logo">BiznesJoy <span>AI</span></div>
+
+        <div>
+          <a href="index.html"> Bosh sahifa </a>
+
+          <a href="analysis.html"> Demo </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function showMessage() {
+        document.getElementById("message").innerHTML =
+          "✅ Ma’lumotlar qabul qilindi. AI tahlili demo rejimida tayyorlanmoqda.";
+      }
+    </script>
+  </body>
+</html>
